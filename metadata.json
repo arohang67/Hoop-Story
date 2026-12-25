@@ -1,0 +1,6 @@
+{
+  "name": "Rim Rattle",
+  "description": "2.5D ragdoll basketball with realistic ball physics, simple jump-and-shoot controls, dynamic nets, and chaotic random court rounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
